@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #2C5F5D; /* Deep teal for CTA dominance and trust */
+  --color-primary-50: #F0F9F8;
+  --color-primary-100: #CCE7E5;
+  --color-primary-200: #99CFCB;
+  --color-primary-300: #66B7B1;
+  --color-primary-400: #339F97;
+  --color-primary-500: #2C5F5D; /* Main primary */
+  --color-primary-600: #234C4A;
+  --color-primary-700: #1A3937;
+  --color-primary-800: #112624;
+  --color-primary-900: #081311;
+
+  /* Secondary Colors */
+  --color-secondary: #F5F2E8; /* Warm cream for section backgrounds */
+  --color-secondary-50: #FEFDFB;
+  --color-secondary-100: #F5F2E8; /* Main secondary */
+  --color-secondary-200: #EBE5D1;
+  --color-secondary-300: #E1D8BA;
+  --color-secondary-400: #D7CBA3;
+  --color-secondary-500: #CDBE8C;
+  --color-secondary-600: #A49870;
+  --color-secondary-700: #7B7254;
+  --color-secondary-800: #524C38;
+  --color-secondary-900: #29261C;
+
+  /* Accent Colors */
+  --color-accent: #D4AF37; /* Gold for transformation highlights */
+  --color-accent-50: #FDF9E7;
+  --color-accent-100: #F9EFBC;
+  --color-accent-200: #F3DF79;
+  --color-accent-300: #EDCF36;
+  --color-accent-400: #D4AF37; /* Main accent */
+  --color-accent-500: #AA8C2C;
+  --color-accent-600: #806921;
+  --color-accent-700: #554616;
+  --color-accent-800: #2B230B;
+  --color-accent-900: #151105;
+
+  /* Background Colors */
+  --color-background: #FFFFFF; /* Pure white for maximum contrast */
+  --color-surface: #FAF8F3; /* Subtle beige for card separation */
+
+  /* Text Colors */
+  --color-text-primary: #2D2D2D; /* High contrast for scanning */
+  --color-text-secondary: #6B6B6B; /* Supporting without distraction */
+
+  /* Status Colors */
+  --color-success: #4CAF50; /* Positive testimonial highlights - green-500 */
+  --color-success-50: #E8F5E8;
+  --color-success-100: #C8E6C9;
+  --color-success-200: #A5D6A7;
+  --color-success-300: #81C784;
+  --color-success-400: #66BB6A;
+  --color-success-500: #4CAF50; /* Main success */
+  --color-success-600: #43A047;
+  --color-success-700: #388E3C;
+  --color-success-800: #2E7D32;
+  --color-success-900: #1B5E20;
+
+  --color-warning: #FF6B35; /* Urgency elements only - orange-500 */
+  --color-warning-50: #FFF3F0;
+  --color-warning-100: #FFE0D6;
+  --color-warning-200: #FFC1AD;
+  --color-warning-300: #FFA284;
+  --color-warning-400: #FF835B;
+  --color-warning-500: #FF6B35; /* Main warning */
+  --color-warning-600: #E55A2B;
+  --color-warning-700: #CC4921;
+  --color-warning-800: #B23817;
+  --color-warning-900: #99270D;
+
+  --color-error: #E53E3E; /* Form validation feedback - red-500 */
+  --color-error-50: #FEF2F2;
+  --color-error-100: #FED7D7;
+  --color-error-200: #FEB2B2;
+  --color-error-300: #FC8181;
+  --color-error-400: #F56565;
+  --color-error-500: #E53E3E; /* Main error */
+  --color-error-600: #C53030;
+  --color-error-700: #9B2C2C;
+  --color-error-800: #742A2A;
+  --color-error-900: #4A1717;
+
+  /* Border Colors */
+  --color-border: #E5E5E5; /* Minimal borders - gray-200 */
+  --color-border-light: #F3F4F6; /* gray-100 */
+  --color-border-dark: #D1D5DB; /* gray-300 */
+}
+
+/* Custom Component Classes */
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-inter font-semibold transition-all duration-250 ease-out hover:shadow-primary;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-text-primary px-6 py-3 rounded-lg font-inter font-medium border border-border transition-all duration-250 ease-out hover:bg-surface;
+  }
+
+  .shadow-primary {
+    box-shadow: 0 4px 12px rgba(44, 95, 93, 0.15);
+  }
+
+  .shadow-card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .transition-smooth {
+    transition: all 250ms ease-out;
+  }
+
+  .transition-reveal {
+    transition: all 300ms ease-out;
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
